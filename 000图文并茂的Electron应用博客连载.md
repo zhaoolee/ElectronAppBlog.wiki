@@ -1,5 +1,5 @@
 # ElectronAppBlog
-图文并茂的Electron应用博客连载；
+图文并茂的Electron应用博客连载；连载地址: https://github.com/zhaoolee/ElectronAppBlog/wiki
 
 Electron 可以将网页封装为可运行在Windows, macOS, Linux的桌面端应用；
 
