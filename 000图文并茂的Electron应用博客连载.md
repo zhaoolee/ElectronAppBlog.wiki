@@ -39,3 +39,8 @@ git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.git
 ```
 
 
+## 联系作者
+
+Mail: [zhaoolee@gmail.com](mailto:zhaoolee@gmail.com)
+
+
