@@ -26,8 +26,16 @@ Electron 可以将网页封装为可运行在Windows, macOS, Linux的桌面端�
 
 ## 图文并茂的Electron应用博客连载，Github完全开源
 
-博客本体可通过 git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.wiki.git 克隆最新版到本地
+- 获取所有博客文章最新版
 
-示例代码可通过 git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.git 克隆最新版到本地
+```
+git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.wiki.git
+```
+
+- 获取所有示例代码最新版
+
+```
+git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.git
+```
 
 
