@@ -51,8 +51,10 @@ yarn add electron
 ```
 # 查看当前yarn的软件源 (https://registry.yarnpkg.com)
 yarn config get registry
+
 # 为yarn设置淘宝源（身处大陆内地且无法科学上网者特供）
 yarn config set registry https://registry.npm.taobao.org
+
 # 为yarn设置官方源
 yarn config set registry https://registry.yarnpkg.com
 ```
@@ -60,10 +62,12 @@ yarn config set registry https://registry.yarnpkg.com
 - npm设置淘宝镜像源的方法和yarn类似
 
 ```
-# 查看当前npm的软件源 (官方镜像源为 https://registry.npmjs.org )
+# 查看当前npm的软件源 (官方镜像源为 https://registry.npmjs.org)
 npm config get registry
+
 # 为npm设置淘宝源（身处大陆内地且无法科学上网者特供）
 npm config set registry https://registry.npm.taobao.org
+
 # 为npm设置官方源（推荐默认）
 npm config set registry https://registry.npmjs.org
 ```
