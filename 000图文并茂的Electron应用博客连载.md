@@ -23,24 +23,3 @@ Electron 可以将网页封装为可运行在Windows, macOS, Linux的桌面端�
 
 - zhaoolee写了很多脚本，缺少界面，想通过这套博客连载，为各种脚本添加界面，并推广这些带界面的开源程序；编程初学者，也可以借鉴这些可以开源程序，完善自己的脚本作品。
 
-
-## 图文并茂的Electron应用博客连载，Github完全开源
-
-- 获取所有博客文章最新版
-
-```
-git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.wiki.git
-```
-
-- 获取所有示例代码最新版
-
-```
-git clone --depth=1 https://github.com/zhaoolee/ElectronAppBlog.git
-```
-
-
-## 联系作者
-
-Mail: [zhaoolee@gmail.com](mailto:zhaoolee@gmail.com)
-
-
