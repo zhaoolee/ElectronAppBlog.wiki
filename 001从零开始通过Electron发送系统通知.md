@@ -26,3 +26,13 @@ categories:
 - macOS版可以通过Reply直接为RSS更新信息设置标识; Windows版和macOS版都可以通过主面板为RSS信息设置标识。
 
 
+## 初始化项目
+
+```
+mkdir GaRssNotice
+cd GaRssNotice
+npm init -y
+npm install yarn -g
+yarn add electron
+```
+
