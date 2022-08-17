@@ -43,6 +43,8 @@ npm install yarn -g
 yarn add electron
 ```
 
+![安装完成](https://user-images.githubusercontent.com/15868458/185045790-3e413001-1e2b-44c1-b7ea-0fdd5641d07b.png)
+
 
 由于中国大陆的网络环境不好，如果`yarn add` 无法安装成功，可以使用淘宝源（淘宝镜像源的版本可能会老一些，为了获取最新的软件源，建议整个科学上网小工具，[科学上网工具可以签到白嫖流量](https://www.v2fy.com/p/109-glados-2021-06-09/) ）
 
