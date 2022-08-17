@@ -26,13 +26,45 @@ categories:
 - macOS版可以通过Reply直接为RSS更新信息设置标识; Windows版和macOS版都可以通过主面板为RSS信息设置标识。
 
 
-## 初始化项目
+## 初始化项目GaRssNotice
+
+我们将项目命名为 GaRssNotice (zhaoolee 做过一个garss的在线rss抓取项目，这节我们来做garss的本地版，支持发送系统通知，所以命名为 GaRssNotice)
 
 ```
 mkdir GaRssNotice
 cd GaRssNotice
 npm init -y
+```
+
+为了提升依赖包安装速度，我这里使用 yarn 来代替 npm 进行依赖包安装；
+
+```
 npm install yarn -g
 yarn add electron
+```
+
+
+由于中国大陆的网络环境不好，如果`yarn add` 无法安装成功，可以使用淘宝源（淘宝镜像源的版本可能会老一些，为了获取最新的软件源，建议整个科学上网小工具，[科学上网工具可以签到白嫖流量](https://www.v2fy.com/p/109-glados-2021-06-09/) ）
+
+- 为yarn设置淘宝镜像源
+
+```
+# 查看当前yarn的软件源 (https://registry.yarnpkg.com)
+yarn config get registry
+# 为yarn设置淘宝源（身处大陆内地且无法科学上网者特供）
+yarn config set registry https://registry.npm.taobao.org
+# 为yarn设置官方源
+yarn config set registry https://registry.yarnpkg.com
+```
+
+- npm设置淘宝镜像源的方法和yarn类似
+
+```
+# 查看当前npm的软件源 (官方镜像源为 https://registry.npmjs.org )
+npm config get registry
+# 为npm设置淘宝源（身处大陆内地且无法科学上网者特供）
+npm config set registry https://registry.npm.taobao.org
+# 为npm设置官方源（推荐默认）
+npm config set registry https://registry.npmjs.org
 ```
 
