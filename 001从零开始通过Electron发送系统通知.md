@@ -26,13 +26,13 @@ categories:
 - macOS版可以通过Reply直接为RSS更新信息设置标识; Windows版和macOS版都可以通过主面板为RSS信息设置标识。
 
 
-## 初始化项目GaRssNotice
+## 初始化项目
 
-我们将项目命名为 GaRssNotice (zhaoolee 做过一个garss的在线rss抓取项目，这节我们来做garss的本地版，支持发送系统通知，所以命名为 GaRssNotice)
+我们将项目命名为 garss (zhaoolee 做过一个名为garss的在线rss抓取项目，这节我们来做garss的桌面端，桌面端系统通知)
 
 ```
-mkdir GaRssNotice
-cd GaRssNotice
+mkdir garss-desktop
+cd garss-desktop
 npm init -y
 ```
 
