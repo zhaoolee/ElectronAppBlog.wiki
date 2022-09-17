@@ -158,10 +158,11 @@ main();
 
 - 其二：配置入口文件后，我们可以将dev对应的`"electron ./main.js"` 替换为 `"electron ."` 
 
-## 在终端中进入项目根目录，运行 npm run dev , 即可启动项目
+## 启动项目
 
+在终端中进入项目根目录，运行 npm run dev , 即可顺利启动项目
 
-
+![从终端启动项目](https://user-images.githubusercontent.com/15868458/190849071-1e47e91f-e980-4648-aac6-1918a8d0d355.gif)
 
 
 
