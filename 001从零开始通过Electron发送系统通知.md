@@ -174,7 +174,7 @@ Electron 的界面是基于web网页的, 为了便于后续维护, 我们采用2
 yarn add webpack --dev
 
 # 安装Babel (转义代码用)
-yarn add babel-loader @babel/core --dev
+yarn add babel-loader @babel/core @babel/preset-react --dev
 
 # 安装React
 yarn add react react-dom
