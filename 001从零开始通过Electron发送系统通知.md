@@ -139,7 +139,7 @@ main();
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-+    "dev": "electron ./main.js"
+    "dev": "electron ./main.js"
   },
   "keywords": [],
   "author": "",
@@ -149,6 +149,12 @@ main();
   }
 }
 ```
+
+我们在scripts中新增了`"dev": "electron ./main.js"` 用于启动项目; 重新配置main字段为 `main.js`, 声明了项目入口文件；
+
+- 为`main`字段配置入口文件`main.js`有什么用？
+其一：配置入口文件，可以让其他开发者能快速找到项目入口；
+其二：配置入口文件后，我们可以将dev对应的`"electron ./main.js"` 替换为 `"electron ."` 
 
 
 
