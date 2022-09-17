@@ -180,6 +180,100 @@ yarn add babel-loader @babel/core @babel/preset-react --dev
 yarn add react react-dom
 
 ```
+- 创建React目录
+
+```
+# 在根目录新建src文件夹，在src 文件夹内新建web文件夹, 存放React文件
+mkdir -p ./src/web
+# 在web文件夹下新建index.jsx 作为React入口
+touch ./src/web/index.jsx
+```
+
+在index.jsx中写入测试内容
+
+```
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+
+const App = () => {
+    return (
+        <div>
+        <h1>GaRSS App</h1>
+        {[
+            {title: "阮一峰的网络日志", url: "http://www.ruanyifeng.com/blog/atom.xml"},
+            {title: "方圆小站", url: "https://fangyuanxiaozhan.com/feed/"}
+        ].map((atom)=> <p key={atom.url}>
+            <a href={atom.url}>{atom.title} | {atom.url}</a>
+        </p>)}
+        </div>
+    );
+}
+
+ReactDOM.render(<App />, document.getElementById('root'));
+```
+
+- 在根目录新建Babel配置文件 `.babelrc`
+
+```
+{
+  "presets": ["@babel/preset-react"]
+}
+```
+
+- 在根目录创建Webpack web开发 配置文件`web.dev.config.js`, 写入以下内容
+
+```
+const path = require('path');
+const HtmlWebpackPlugin = require('html-webpack-plugin');
+
+module.exports = {
+    mode: "development",
+    entry: path.join(__dirname, 'src', 'web', 'index.jsx'),
+    output: {
+        path: path.join(__dirname, 'src', 'web-dist')
+    },
+    plugins: [
+        new HtmlWebpackPlugin({
+          template: path.join(__dirname, 'index.html'),
+        })
+    ],
+    module: {
+        rules: [
+            {
+                test: /\.jsx$/,
+                exclude: /node_modules/,
+                use: {
+                    loader: 'babel-loader',
+                    options: {
+                        presets: ['@babel/preset-react']
+                    }
+                }
+            }
+        ]
+    },
+    devServer: {
+        static: {
+            directory: path.join(__dirname, 'src', 'web-dist'),
+        },
+        port: 4000,
+        hot: true,
+        allowedHosts: 'all',
+    },
+    watch: true,
+};
+```
+
+- 修改package.json 脚本
+
+```
+# 添加start脚本，启动web开发工作流
+"start": "webpack serve --config web.dev.config.js"
+```
+
+
+
+
 
 
 
