@@ -164,5 +164,13 @@ main();
 
 ![从终端启动项目](https://user-images.githubusercontent.com/15868458/190849071-1e47e91f-e980-4648-aac6-1918a8d0d355.gif)
 
+## 界面开发: 接入Webpack, React 等完善开发工作流
+
+Electron 的界面是基于web网页的, 为了便于后续维护, 我们采用2022年流行的React进行开发, 为了便于开发，我们需要安装Webpack及相关插件完善前端开发工作流。
+
+
+
+
+
 
 
