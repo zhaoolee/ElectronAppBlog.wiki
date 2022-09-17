@@ -51,7 +51,7 @@ yarn add electron
 
 <img width="1186" alt="image" src="https://user-images.githubusercontent.com/15868458/190844462-2ce9d811-4ade-498d-90f9-85d6abc8079c.png">
 
-
+## 初始化项目出现问题的解决方案
 
 由于中国大陆的网络环境不好，如果`yarn add` 无法安装成功，可以使用淘宝源（淘宝镜像源的版本可能会老一些，为了获取最新的软件源，建议整个科学上网小工具，[签到白嫖科学上网工具流量Chrome扩展工具推荐](https://www.v2fy.com/p/109-glados-2021-06-09/) ）
 
@@ -80,4 +80,56 @@ npm config set registry https://registry.npm.taobao.org
 # 为npm设置官方源（推荐默认）
 npm config set registry https://registry.npmjs.org
 ```
+
+## 进行项目初始化
+
+- 在项目根目录创建index.html , 写入以下内容(写什么内容都行, 符合html规范即可)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GaRSS</title>
+</head>
+<body>
+    <div id="root">
+        <h1>GaRSS</h1>
+        <p>实时获取RSS更新推送</p>
+    </div>
+</body>
+</html>
+```
+
+- 在项目根目录创建main.js ,完成创建窗口的逻辑
+
+```Node.js
+const { app, BrowserWindow, Notification } = require('electron');
+const path = require('path');
+
+// 创建主程序窗口
+const createWindow = () => {
+    const win = new BrowserWindow({
+      width: 800,
+      height: 600
+    })
+    // 加载index.html文件
+    win.loadFile(path.join(__dirname, 'index.html'))
+}
+
+function main () {
+    // 当app准备好时，创建窗口
+    app.whenReady().then(()=>{createWindow();})
+}
+
+main();
+```
+
+
+
+
+
+
 
