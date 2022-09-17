@@ -127,7 +127,26 @@ function main () {
 main();
 ```
 
+- 修改package.json, 设置项目启动脚本, 配置入口文件
 
+```
+{
+  "name": "garss-desktop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "electron ./main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^20.1.4"
+  }
+}
+```
 
 
 
