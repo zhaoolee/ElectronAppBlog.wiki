@@ -43,9 +43,9 @@ npm install yarn -g
 yarn add electron
 ```
 
-初始化项目Gif演示
+运行以上命令，进行项目初始化
 
-![初始化项目](https://user-images.githubusercontent.com/15868458/190844862-8ec5b8c4-aadf-4338-8cde-bb6cf5aa53c8.gif)
+![初始化项目](https://user-images.githubusercontent.com/15868458/190844987-46574c48-d330-4b5a-bcab-07ce68249602.gif)
 
 使用VSCode查看项目根目录package.json，可以看到Electron版本信息
 
