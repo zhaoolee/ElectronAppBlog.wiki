@@ -171,7 +171,7 @@ Electron 的界面是基于web网页的, 为了便于后续维护, 我们采用2
 
 ```
 # 安装Webpack 及相关插件
-yarn add webpack webpack-cli html-webpack-plugin --dev
+yarn add webpack webpack-cli html-webpack-plugin webpack-dev-server --dev
 
 # 安装Babel (转义代码用)
 yarn add babel-loader @babel/core @babel/preset-react --dev
