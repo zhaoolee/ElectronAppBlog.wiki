@@ -169,8 +169,17 @@ main();
 Electron 的界面是基于web网页的, 为了便于后续维护, 我们采用2022年流行的React进行开发, 为了便于开发，我们需要安装Webpack及相关插件完善前端开发工作流。
 
 
+```
+# 安装Webpack 
+yarn add webpack --dev
 
+# 安装Babel (转义代码用)
+yarn install babel-loader @babel/core --dev
 
+# 安装React
+yarn add react react-dom
+
+```
 
 
 
