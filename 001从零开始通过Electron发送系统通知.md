@@ -25,25 +25,32 @@ categories:
 
 - macOS版可以通过Reply直接为RSS更新信息设置标识; Windows版和macOS版都可以通过主面板为RSS信息设置标识。
 
+## 前期准备
+
+安装Node.js，Node.js下载页面 https://nodejs.org/en/download/ , 我所使用的Node.js版本为 v16.13.0, Node.js安装完成后，在终端运行`node -v` 可查看版本号；
 
 ## 初始化项目
 
-我们将项目命名为 garss (zhaoolee 做过一个名为garss的在线rss抓取项目，这节我们来做garss的桌面端，桌面端系统通知)
+
+我们将项目命名为 garss (zhaoolee 做过一个名为garss的在线rss抓取项目，这节我们来做garss的桌面端，桌面端系统通知)，为了便于区分, 项目文件夹名为 garss-desktop，后续打包App，App名称可自定义。
 
 ```
 mkdir garss-desktop
 cd garss-desktop
 npm init -y
-```
-
-为了提升依赖包安装速度，我这里使用 yarn 来代替 npm 进行依赖包安装；
-
-```
+# 为了提升依赖包安装速度，我这里使用 yarn 来代替 npm 进行依赖包安装；
 npm install yarn -g
 yarn add electron
 ```
 
-![安装完成](https://user-images.githubusercontent.com/15868458/185045790-3e413001-1e2b-44c1-b7ea-0fdd5641d07b.png)
+初始化项目Gif演示
+
+![初始化项目](https://user-images.githubusercontent.com/15868458/190844862-8ec5b8c4-aadf-4338-8cde-bb6cf5aa53c8.gif)
+
+使用VSCode查看项目根目录package.json，可以看到Electron版本信息
+
+<img width="1186" alt="image" src="https://user-images.githubusercontent.com/15868458/190844462-2ce9d811-4ade-498d-90f9-85d6abc8079c.png">
+
 
 
 由于中国大陆的网络环境不好，如果`yarn add` 无法安装成功，可以使用淘宝源（淘宝镜像源的版本可能会老一些，为了获取最新的软件源，建议整个科学上网小工具，[科学上网工具可以签到白嫖流量](https://www.v2fy.com/p/109-glados-2021-06-09/) ）
