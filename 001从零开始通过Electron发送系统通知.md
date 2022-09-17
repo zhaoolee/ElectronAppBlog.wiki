@@ -51,6 +51,8 @@ yarn add electron
 
 <img width="1186" alt="image" src="https://user-images.githubusercontent.com/15868458/190844462-2ce9d811-4ade-498d-90f9-85d6abc8079c.png">
 
+企业开发者可能会用到的小技巧: 这里的Electron 版本号 `^20.1.4` 开头有个 `^` , 这个代表自动升级小版本, 通俗理解就是, 目前的大版本号是 20, Electron未来发布的, 20开头的版本, 每次重装Electron 包，都会自动升级， 如果你是为企业开发Electron应用, 对Electron 的稳定性高，或者接入了指定Electron版本的第三方服务（比如声网Agora），可以把`^`符号直接删掉, 这样就锁定了Electron版本。如果需要升级使用新特性, 再手动改package.json中的Electron版本号。
+
 ## 初始化项目出现问题的解决方案
 
 由于中国大陆的网络环境不好，如果`yarn add` 无法安装成功，可以使用淘宝源（淘宝镜像源的版本可能会老一些，为了获取最新的软件源，建议整个科学上网小工具，[签到白嫖科学上网工具流量Chrome扩展工具推荐](https://www.v2fy.com/p/109-glados-2021-06-09/) ）
@@ -137,7 +139,7 @@ main();
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "electron ./main.js"
++    "dev": "electron ./main.js"
   },
   "keywords": [],
   "author": "",
@@ -147,6 +149,8 @@ main();
   }
 }
 ```
+
+
 
 
 
