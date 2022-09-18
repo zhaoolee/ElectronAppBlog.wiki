@@ -320,8 +320,9 @@ main();
 "dev": "concurrently 'electron ./main.js' 'webpack serve --config web.dev.webpack.config.js' "
 ```
 
-我们可以通过npm run dev查看运行的效果，以及web热更新是否运行正常
+我们可以通过npm run dev查看React运行的效果，以及web热更新是否运行正常
 
+![检测React运行状态以及热更新](https://user-images.githubusercontent.com/15868458/190891812-902ea1f7-60cf-4332-b932-963ea4bdf125.gif)
 
 
 这里使用了 concurrently 这个开发依赖包，作用是可以同时运行 `electron ./main.js` 和  `webpack serve --config web.dev.webpack.config.js` 一键启动「包含热更新的web开发服务」和「electron 主进程」，如果你不喜欢这种过于简化的启动方式，可以分别配置 `"dev-electron": "electron ./main.js"` 和 `"dev-web": "webpack serve --config web.dev.webpack.config.js"` ， 然后先后在命令行两个窗口运行 `dev-web` 和 `dev-electron` 即可。
