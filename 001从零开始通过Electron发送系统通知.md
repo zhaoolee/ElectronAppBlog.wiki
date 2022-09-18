@@ -179,10 +179,8 @@ yarn add babel-loader @babel/core @babel/preset-react --dev
 # 安装React
 yarn add react react-dom
 
-# 安装开发依赖包concurrently 用于并行执行「前端Web开发进程」与「Electron进程」
-
+# concurrently 用于并行执行「前端Web热更新工作流」与「Electron进程」
 yarn add concurrently --dev
-
 ```
 - 创建React目录
 
@@ -260,19 +258,17 @@ module.exports = {
         static: {
             directory: path.join(__dirname, 'src', 'web-dist'),
         },
-        port: 4000,
+        port: 6800,
         hot: true,
         allowedHosts: 'all',
-    },
-    watch: true,
+    }
 };
 ```
 
-- 修改package.json 脚本
+- 修改package.json 中名为 `dev` 的script
 
 ```
-# 添加start脚本，启动web开发工作流
-"start": "webpack serve --config web.dev.config.js"
+"dev": "concurrently 'electron ./main.js' 'webpack serve --config web.dev.config.js' "
 ```
 
 
