@@ -228,7 +228,10 @@ ReactDOM.render(<App />, document.getElementById('root'));
 但React代码，不能直接运行在浏览器中，我们需要使用Babel进行转义
 
 - 在根目录新建Babel配置文件 `.babelrc`
-
+```
+touch .babelrc
+```
+在 .babelrc 中写入以下内容
 ```
 {
   "presets": ["@babel/preset-react"]
