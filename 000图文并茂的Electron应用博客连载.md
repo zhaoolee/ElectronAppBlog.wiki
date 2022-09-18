@@ -1,9 +1,9 @@
-# ElectronAppBlog
+# 🌈  ElectronAppBlog
 图文并茂的Electron应用博客连载；连载地址: https://github.com/zhaoolee/ElectronAppBlog/wiki
 
 Electron 可以将网页封装为可运行在Windows, macOS, Linux的桌面端应用；
 
-## Electron有什么应用场景？
+## 🧐 Electron有什么应用场景？
 
 - 如果你用Web完成了一个聊天室，经过Electron封装，聊天室可以拥有系统托盘图标，新消息数量提醒，系统消息弹窗，macOS可通过弹窗直接回复消息，体验极佳！
 
@@ -11,7 +11,7 @@ Electron 可以将网页封装为可运行在Windows, macOS, Linux的桌面端�
 
 - 如果你是一个Web开发者，开发了一款Web版任务清单提醒程序，经过Electron封装，软件可以实现开机自启，让用户不错过任何提醒。
 
-## 为什么要写图文并茂的Electron应用博客连载？
+## 🎏 为什么要写图文并茂的Electron应用博客连载？
 
 - 2022年，zhaoolee基于Electron完成了一套Web端社交应用到桌面端的移植，积累一些Electron开发的宝贵经验，想要分享给需要的开发者。
 
