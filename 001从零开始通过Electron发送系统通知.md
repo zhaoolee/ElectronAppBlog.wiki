@@ -221,6 +221,9 @@ const App = () => {
 
 ReactDOM.render(<App />, document.getElementById('root'));
 ```
+这里是标准的React 入口文件, 在App组件中, 展示了 「阮一峰的网络日志」和 「方圆小站」的 RSS订阅地址；
+最后一行，将App组件注入到index.html 内 id 为 **root**的 DOM中
+但React 代码，不能直接运行在浏览器中，我们需要使用Babel进行转义
 
 - 在根目录新建Babel配置文件 `.babelrc`
 
@@ -229,8 +232,15 @@ ReactDOM.render(<App />, document.getElementById('root'));
   "presets": ["@babel/preset-react"]
 }
 ```
+Babel功能非常丰富，我们目前只用到React转义，所以一行配置就够用了，但Babel无法仅凭一个配置文件，就能编译React 代码，我们还需要将Babel配置到现象级打包工具Webpack中，Webpack就像是无限手套，Babel就像是灵魂宝石，以上比喻并不严谨，无限手套能镶嵌的宝石数量是有上限的，Webpack可以无上限地接入大量插件。
+
+### 闲话Webpack(闲话可以不看)
+Webpack虽然常被称作打包工具，但能力不仅限于「打包」，Webpack可以在开发阶段提供热更新服务，让我们无需刷新页面，即可查看新代码的页面效果；
+Webpack的理念有点像微信，追求大而全，其配置的复杂程度，被中外广大程序员老哥们诟病，于是出了各类配置简化的打包工具，如rollup ，vite ，从实用主义的角度出发，Webpack依然是首选，因为它运行稳定，功能丰富，即使遇到难搞的配置，也可以在技术社区找到解决方案；
 
 - 在根目录创建Webpack web开发 配置文件`web.dev.config.js`, 写入以下内容
+
+Webpack
 
 ```
 const path = require('path');
