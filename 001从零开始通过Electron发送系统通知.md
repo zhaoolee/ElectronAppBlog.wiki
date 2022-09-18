@@ -219,19 +219,8 @@ ReactDOM.render(<App />, document.getElementById('root'));
 
 最后一行`ReactDOM.render(<App />, document.getElementById('root'));`，将App组件注入到index.html 内id为**root**的DOM中
 
-但React代码，不能直接运行在浏览器中，我们需要使用Babel进行转义
+但React代码，不能直接运行在浏览器中，我们需要使用Babel进行转义, 我们需要将Babel配置到现象级打包工具Webpack中，Webpack就像是无限手套，Babel就像是灵魂宝石，以上比喻其实并不严谨，无限手套安装宝石数量是有上限的，Webpack可以无上限地接入类似Babel的宝石。
 
-- 在根目录新建Babel配置文件 `.babelrc`
-```
-touch .babelrc
-```
-在 .babelrc 中写入以下内容
-```
-{
-  "presets": ["@babel/preset-react"]
-}
-```
-Babel功能非常丰富，我们目前只用到React转义，所以一行配置就够用了，但Babel无法仅凭一个配置文件，就能编译React 代码，我们还需要将Babel配置到现象级打包工具Webpack中，Webpack就像是无限手套，Babel就像是灵魂宝石，以上比喻并不严谨，无限手套能镶嵌的宝石数量是有上限的，Webpack可以无上限地接入大量插件。
 
 ### 🍭 闲话Webpack (没兴趣可以跳过) 
 Webpack虽然常被称作打包工具，但能力不仅限于「打包」，Webpack可以在开发阶段提供热更新服务，让我们无需刷新页面，即可查看新代码的页面效果。
@@ -370,6 +359,8 @@ main();
 我们在点击「阮一峰的网络日志」或「方圆小站」旁边的「获取最新内容」，可以触发main.js的爬虫程序，爬虫获取rss内容成功后，会触发Notification弹窗提醒，弹窗会展示最新的文章「标题」以及「所属的博客」。这个爬虫功能，后面可以做成定时任务，这样，我们就可以近乎实时地收到支持RSS网站更新文章的信息了。
 
 在src文件夹中，新建desktop文件夹，用于存放electron相关逻辑文件，然后在desktop文件夹中新建 notification.js ，用于存放发起Notification的逻辑，我们只需在main.js中引入notification.js，即可运行notification.js 内部的逻辑，这样的好处在于，可以减少单个文件的代码量，也便于后续排错。
+
+
 
 ## 📲 从Electron主进程中获取数据
 
