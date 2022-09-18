@@ -234,13 +234,13 @@ ReactDOM.render(<App />, document.getElementById('root'));
 ```
 Babel功能非常丰富，我们目前只用到React转义，所以一行配置就够用了，但Babel无法仅凭一个配置文件，就能编译React 代码，我们还需要将Babel配置到现象级打包工具Webpack中，Webpack就像是无限手套，Babel就像是灵魂宝石，以上比喻并不严谨，无限手套能镶嵌的宝石数量是有上限的，Webpack可以无上限地接入大量插件。
 
-### 闲话Webpack(闲话可以不看)
-Webpack虽然常被称作打包工具，但能力不仅限于「打包」，Webpack可以在开发阶段提供热更新服务，让我们无需刷新页面，即可查看新代码的页面效果；
-Webpack的理念有点像微信，追求大而全，其配置的复杂程度，被中外广大程序员老哥们诟病，于是出了各类配置简化的打包工具，如rollup ，vite ，从实用主义的角度出发，Webpack依然是首选，因为它运行稳定，功能丰富，即使遇到难搞的配置，也可以在技术社区找到解决方案；
+### 闲话Webpack (没兴趣可以跳过) 🍭
+Webpack虽然常被称作打包工具，但能力不仅限于「打包」，Webpack可以在开发阶段提供热更新服务，让我们无需刷新页面，即可查看新代码的页面效果。
+Webpack的理念有点像微信，追求大而全，webpack配置的复杂程度，被中外广大程序员老哥们诟病，有痛点就有解决方案，后面出现了各类配置简化的打包工具，如rollup ，vite ，从实用主义的角度出发，当前阶段，Webpack依然是首选，因为它运行稳定，功能丰富，即使遇到难搞的配置，也可以在技术社区找到解决方案。
 
-- 在根目录创建Webpack web开发 配置文件`web.dev.config.js`, 写入以下内容
+- 在根目录创建Webpack web开发配置文件 `web.dev.webpack.config.js`, 写入以下内容
 
-Webpack
+Webpack 官方的配置文件名为 webpack.config.js, 但为了区分「开发环境 dev」与「生产环境 prod」的配置，我们一般会使用一目了然的的文件名，比如web.dev.webpack.config.js  就代表用于 「web」.「开发环境」.「webpack配置文件」
 
 ```
 const path = require('path');
@@ -285,7 +285,7 @@ module.exports = {
 - 修改package.json 中名为 `dev` 的script
 
 ```
-"dev": "concurrently 'electron ./main.js' 'webpack serve --config web.dev.config.js' "
+"dev": "concurrently 'electron ./main.js' 'webpack serve --config web.dev.webpack.config.js' "
 ```
 
 
