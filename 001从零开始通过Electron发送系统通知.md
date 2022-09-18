@@ -327,6 +327,38 @@ main();
 
 这里使用了 concurrently 这个开发依赖包，作用是可以同时运行 `electron ./main.js` 和  `webpack serve --config web.dev.webpack.config.js` 一键启动「包含热更新的web开发服务」和「electron 主进程」，如果你不喜欢这种过于简化的启动方式，可以分别配置 `"dev-electron": "electron ./main.js"` 和 `"dev-web": "webpack serve --config web.dev.webpack.config.js"` ， 然后先后在命令行两个窗口运行 `dev-web` 和 `dev-electron` 即可。
 
+当前的package.json为
+
+```json
+{
+  "name": "garss-desktop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently 'electron ./main.js' 'webpack serve --config web.dev.webpack.config.js' "
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^20.1.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.19.1",
+    "@babel/preset-react": "^7.18.6",
+    "babel-loader": "^8.2.5",
+    "concurrently": "^7.4.0",
+    "html-webpack-plugin": "^5.5.0",
+    "webpack": "^5.74.0",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.11.0"
+  }
+}
+```
 
 
 
