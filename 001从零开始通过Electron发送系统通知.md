@@ -15,7 +15,7 @@ categories:
 ---
 
 
-## 本节我们实现一个Electron 提醒RSS更新的应用
+## 🌈 本节我们实现一个Electron 提醒RSS更新的应用 
 
 - 我们可以订阅RSS源，支持自定义设置爬取的间隔时间。
 
