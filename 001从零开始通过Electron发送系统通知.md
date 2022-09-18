@@ -222,8 +222,10 @@ const App = () => {
 ReactDOM.render(<App />, document.getElementById('root'));
 ```
 这里是标准的React 入口文件, 在App组件中, 展示了 「阮一峰的网络日志」和 「方圆小站」的 RSS订阅地址；
-最后一行，将App组件注入到index.html 内 id 为 **root**的 DOM中
-但React 代码，不能直接运行在浏览器中，我们需要使用Babel进行转义
+
+最后一行`ReactDOM.render(<App />, document.getElementById('root'));`，将App组件注入到index.html 内id为**root**的DOM中
+
+但React代码，不能直接运行在浏览器中，我们需要使用Babel进行转义
 
 - 在根目录新建Babel配置文件 `.babelrc`
 
