@@ -31,7 +31,7 @@ categories:
 - 可以稳定查看Github图片的网络环境，测试地址 https://user-images.githubusercontent.com/15868458/190891812-902ea1f7-60cf-4332-b932-963ea4bdf125.gif 
 - 安装VSCode 下载地址 https://code.visualstudio.com/download
 
-## 初始化项目
+## 💡 初始化项目
 
 我们将项目命名为 garss (zhaoolee 做过一个名为garss的在线rss抓取项目，这节我们来做garss的桌面端，桌面端系统通知)，为了便于区分, 项目文件夹名为 garss-desktop，后续打包App，App名称可自定义。
 
@@ -54,7 +54,7 @@ yarn add electron
 
 企业开发者可能会用到的小技巧: 这里的Electron 版本号 `^20.1.4` 开头有个 `^` , 这个代表自动升级小版本, 通俗理解就是, 目前的大版本号是 20, Electron未来发布的, 20开头的版本, 每次重装Electron 包，都会自动升级， 如果你是为企业开发Electron应用, 对Electron 的稳定性高，或者接入了指定Electron版本的第三方服务（比如声网Agora），可以把`^`符号直接删掉, 这样就锁定了Electron版本。如果需要升级使用新特性, 再手动改package.json中的Electron版本号。
 
-## 初始化项目出现问题的解决方案
+## 🎯 初始化项目出现问题的解决方案
 
 由于中国大陆的网络环境不好，如果`yarn add` 无法安装成功，可以使用淘宝源（淘宝镜像源的版本可能会老一些，为了获取最新的软件源，建议整个科学上网小工具，[签到白嫖科学上网工具流量Chrome扩展工具推荐](https://www.v2fy.com/p/109-glados-2021-06-09/) ）
 
@@ -84,7 +84,7 @@ npm config set registry https://registry.npm.taobao.org
 npm config set registry https://registry.npmjs.org
 ```
 
-## 进行项目初始化
+## 🔨 开始开发
 
 - 在项目根目录创建index.html , 写入以下内容(写什么内容都行, 符合html规范即可)
 
@@ -159,7 +159,7 @@ main();
 
 - 其二：配置入口文件后，我们可以将dev对应的`"electron ./main.js"` 替换为 `"electron ."` 
 
-## 启动项目
+## 🚀 启动项目
 
 在终端中进入项目根目录，运行 npm run dev , 即可顺利启动项目
 
@@ -363,7 +363,7 @@ main();
 
 
 
-## 做一个Notification弹窗测试
+## 🔫 做一个Notification弹窗测试
 
 我们在点击「阮一峰的网络日志」或「方圆小站」旁边的「获取最新内容」，可以触发main.js的爬虫程序，爬虫获取rss内容成功后，会触发Notification弹窗提醒，弹窗会展示最新的文章「标题」以及「所属的博客」。这个爬虫功能，后面可以做成定时任务，这样，我们就可以近乎实时地收到支持RSS网站更新文章的信息了。
 
