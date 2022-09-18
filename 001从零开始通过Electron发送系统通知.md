@@ -311,11 +311,20 @@ function main () {
 main();
 ```
 
+以上更新，主要是将主界面「加载本地文件」改为「加载URL内容」，可以非常方便地进行web界面开发，后面进入打包流程的时候，我会进行环境变量配置，完善代码。
+延迟1000毫秒loadURL，是为了保证webpack热更新启动，当然这里的1000毫秒是我的经验值，如果你的Electron无法顺利显示内容， 而浏览器访问 http://localhost:6800 可以看到内容，可以将1000改为3000
+
 - 修改package.json 中名为 `dev` 的script
 
 ```
 "dev": "concurrently 'electron ./main.js' 'webpack serve --config web.dev.webpack.config.js' "
 ```
+
+我们可以通过npm run dev查看运行的效果，以及web热更新是否运行正常
+
+
+
+这里使用了 concurrently 这个开发依赖包，作用是可以同时运行 `electron ./main.js` 和  `webpack serve --config web.dev.webpack.config.js` 一键启动「包含热更新的web开发服务」和「electron 主进程」，如果你不喜欢这种过于简化的启动方式，可以分别配置 `"dev-electron": "electron ./main.js"` 和 `"dev-web": "webpack serve --config web.dev.webpack.config.js"` ， 然后先后在命令行两个窗口运行 `dev-web` 和 `dev-electron` 即可。
 
 
 
