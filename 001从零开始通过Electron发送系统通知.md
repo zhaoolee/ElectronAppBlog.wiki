@@ -25,12 +25,13 @@ categories:
 
 - macOS版可以通过Reply直接为RSS更新信息设置标识; Windows版和macOS版都可以通过主面板为RSS信息设置标识。
 
-## 前期准备
+## 📜 前期准备
 
-安装Node.js，Node.js下载页面 https://nodejs.org/en/download/ , 我所使用的Node.js版本为 v16.13.0, Node.js安装完成后，在终端运行`node -v` 可查看版本号；
+- 安装Node.js，Node.js下载页面 https://nodejs.org/en/download/ , 我所使用的Node.js版本为 v16.13.0, Node.js安装完成后，在终端运行`node -v` 可查看版本号；
+- 可以稳定查看Github图片的网络环境，测试地址 https://user-images.githubusercontent.com/15868458/190891812-902ea1f7-60cf-4332-b932-963ea4bdf125.gif 
+- 安装VSCode 下载地址 https://code.visualstudio.com/download
 
 ## 初始化项目
-
 
 我们将项目命名为 garss (zhaoolee 做过一个名为garss的在线rss抓取项目，这节我们来做garss的桌面端，桌面端系统通知)，为了便于区分, 项目文件夹名为 garss-desktop，后续打包App，App名称可自定义。
 
