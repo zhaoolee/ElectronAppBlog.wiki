@@ -173,11 +173,15 @@ Electron 的界面是基于web网页的, 为了便于后续维护, 我们采用2
 # 安装Webpack 及相关插件
 yarn add webpack webpack-cli html-webpack-plugin webpack-dev-server --dev
 
-# 安装Babel (转义代码用)
+# 安装Babel (配置到Webpack 进行React代码转义)
 yarn add babel-loader @babel/core @babel/preset-react --dev
 
 # 安装React
 yarn add react react-dom
+
+# 安装开发依赖包concurrently 用于并行执行「前端Web开发进程」与「Electron进程」
+
+yarn add concurrently --dev
 
 ```
 - 创建React目录
