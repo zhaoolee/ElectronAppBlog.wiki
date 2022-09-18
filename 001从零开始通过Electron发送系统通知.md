@@ -280,6 +280,8 @@ module.exports = {
     }
 };
 ```
+`web.dev.webpack.config.js`通过`devServer`配置了支持热更新的开发服务器，并通过rules配置，设置以`.jsx`结尾的React文件，都通过`@babel/preset-react` 进行编译运行。
+
 - 更新main.js
 
 
@@ -366,6 +368,12 @@ main();
 ## 🔫 做一个Notification弹窗测试
 
 我们在点击「阮一峰的网络日志」或「方圆小站」旁边的「获取最新内容」，可以触发main.js的爬虫程序，爬虫获取rss内容成功后，会触发Notification弹窗提醒，弹窗会展示最新的文章「标题」以及「所属的博客」。这个爬虫功能，后面可以做成定时任务，这样，我们就可以近乎实时地收到支持RSS网站更新文章的信息了。
+
+在src文件夹中，新建desktop文件夹，用于存放electron相关逻辑文件，然后在desktop文件夹中新建 notification.js ，用于存放发起Notification的逻辑，我们只需在main.js中引入notification.js，即可运行notification.js 内部的逻辑，这样的好处在于，可以减少单个文件的代码量，也便于后续排错。
+
+## 📲 从Electron主进程中获取数据
+
+main.js 运行 Electron 主进程，主进程可以运行爬虫程序，直接从互联网获取数据
 
 
 （未完待续，进度40%）
