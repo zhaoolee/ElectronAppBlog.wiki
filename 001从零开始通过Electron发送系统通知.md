@@ -117,8 +117,15 @@ const createWindow = () => {
       width: 800,
       height: 600
     })
-    // 加载index.html文件
-    win.loadFile(path.join(__dirname, 'index.html'))
+    // 生产环境, 加载index.html文件
+    // win.loadFile(path.join(__dirname, 'src', 'web-dist', 'index.html'))
+    /*开发阶段
+    使用webpack-dev-server热更新, 提升开发效率, 
+    这里延迟1秒，是为了等待webpack-dev-server启动
+    */
+    setTimeout(()=>{
+        win.loadURL('http://localhost:6800');
+    }, 1000);
 }
 
 function main () {
