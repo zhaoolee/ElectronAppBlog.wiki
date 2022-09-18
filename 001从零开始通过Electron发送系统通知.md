@@ -117,15 +117,8 @@ const createWindow = () => {
       width: 800,
       height: 600
     })
-    // 生产环境, 加载index.html文件
-    // win.loadFile(path.join(__dirname, 'src', 'web-dist', 'index.html'))
-    /*开发阶段
-    使用webpack-dev-server热更新, 提升开发效率, 
-    这里延迟1秒，是为了等待webpack-dev-server启动
-    */
-    setTimeout(()=>{
-        win.loadURL('http://localhost:6800');
-    }, 1000);
+    // 加载index.html文件
+    win.loadFile(path.join(__dirname, 'index.html'))
 }
 
 function main () {
@@ -285,6 +278,37 @@ module.exports = {
         allowedHosts: 'all',
     }
 };
+```
+- 更新main.js
+
+
+```Node.js
+const { app, BrowserWindow, Notification } = require('electron');
+const path = require('path');
+
+// 创建主程序窗口
+const createWindow = () => {
+    const win = new BrowserWindow({
+      width: 800,
+      height: 600
+    })
+    // 生产环境, 加载index.html文件
+    // win.loadFile(path.join(__dirname, 'src', 'web-dist', 'index.html'))
+    /*开发阶段
+    使用webpack-dev-server热更新, 提升开发效率, 
+    这里延迟1秒，是为了等待webpack-dev-server启动
+    */
+    setTimeout(()=>{
+        win.loadURL('http://localhost:6800');
+    }, 1000);
+}
+
+function main () {
+    // 当app准备好时，创建窗口
+    app.whenReady().then(()=>{createWindow();})
+}
+
+main();
 ```
 
 - 修改package.json 中名为 `dev` 的script
